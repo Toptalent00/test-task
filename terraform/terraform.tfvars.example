@@ -1,0 +1,4 @@
+project_id         = "my-gcp-project"
+region             = "europe-west1"
+service_name       = "django-realworld"
+deployer_principal = "serviceAccount:1234567890@cloudbuild.gserviceaccount.com"
